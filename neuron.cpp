@@ -11,8 +11,6 @@ using namespace std;
  *   In-between -> Pattern is partially recognized
  */
 
-
-
 /* Activation function -> ReLU
  *   f(x) = max(0, x), where x is the input to the activation function
  *   (the neuron's weighted sum plus bias).
